@@ -86,6 +86,7 @@ Every directory and its main files:
 | Path | Description |
 |---|---|
 | [`README.md`](README.md) | This guide. |
+| [`LICENSE`](LICENSE), [`NOTICE`](NOTICE) | Apache License 2.0 for the project's own code, and a notice listing the third-party components that keep their own licenses. |
 | [`images/`](images) | Photographs of the frame used in this README (`photo-mode.jpg`, `quote-mode.jpg`). |
 | [`fonts/`](fonts) | `LiberationSerif-Regular.ttf` and its license: the source font for the generated serif bitmaps. |
 | [`Pico_ePaper_73/`](Pico_ePaper_73) | The firmware project (CMake, Pico SDK). Build output goes to `build/epd.uf2`. |
@@ -446,6 +447,7 @@ writable card, and its UTC initialization marker; synchronize again if needed.
 
 | Component | Where | License |
 |---|---|---|
+| This project's own code (`main.c`, `timezone.c`, `examples/litclock.*`, `scripts/`, `tests/`) | repository root | Apache License 2.0, see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE) |
 | Waveshare display, GUI and RTC code | `Pico_ePaper_73/lib/e-Paper`, `GUI`, `RTC`, `Config` | MIT-style permission notice in each file header |
 | Small bitmap fonts `font8` to `font24` | `Pico_ePaper_73/lib/Fonts/` | STMicroelectronics, BSD-style (3-clause) notice in each file |
 | FatFs (ChaN) | `lib/FatFs_SPI/ff14a/` | BSD-style, see `ff14a/LICENSE.txt` |
@@ -461,9 +463,9 @@ this repository because the firmware does not use them.
 Project Gutenberg texts are treated as public domain in the United States, and
 the source collection screened them under Canadian rules. Copyright terms
 differ by country: check the original work and edition for your own use.
-The project's own code (`main.c`, `timezone.c`, `examples/litclock.*`,
-`scripts/`, `tests/`) is by Markus van Kempen. No license file has been added
-for it yet.
+The project's own code is by Markus van Kempen and is licensed under the
+Apache License 2.0 (see [`LICENSE`](LICENSE)). The quote text is not covered by
+that license.
 
 ---
 

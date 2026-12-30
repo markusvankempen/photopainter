@@ -1,0 +1,17 @@
+Photo and Quote Painter
+Copyright 2026 Markus van Kempen
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+That license covers the project's own code: Pico_ePaper_73/main.c,
+Pico_ePaper_73/timezone.c, Pico_ePaper_73/examples/litclock.*, scripts/ and tests/.
+
+Third-party components keep their own licenses (see the README section
+"Licenses and third-party components"):
+  - Waveshare display, GUI and RTC code: MIT-style notice in each file
+  - STMicroelectronics bitmap fonts (font8 to font24): BSD-style notice in each file
+  - FatFs by ChaN: see Pico_ePaper_73/lib/FatFs_SPI/ff14a/LICENSE.txt
+  - SD-card SPI driver by Carl John Kugler III: Apache License 2.0
+  - Liberation Serif: SIL Open Font License 1.1 (fonts/LICENSE-Liberation-OFL.txt)
+
+The passages in sdcard/quotes/ are text from public-domain Project Gutenberg
+works and are not covered by this license.
